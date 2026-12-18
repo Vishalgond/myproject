@@ -1,0 +1,35 @@
+*{
+    font-family: Roboto;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+.header .navbar{
+    min-height:80px;
+
+}
+#slider .carousel-caption{
+    background:rgba(0, 0,0,.7);
+   min-height:500px;
+    width:100%;
+}
+#slider .carousel-caption{
+    right:0%;
+    left:0%;
+
+@media  (max-width:768px){
+    .header .nav-link{
+        text-align: center;
+    }
+#slider .carousel-caption{
+    display:block !important;
+}
+#slider .carousel-item img{
+    height: 300px;
+}
+}
+}
+.noti marquee{
+    min-height:80px;
+    text-align: center;
+}

@@ -1,0 +1,29 @@
+*{
+	
+}
+.item{
+	height:300px;
+	background:#ff00ff;
+	border-radius:10px;
+}
+h1{
+	text-align:center;
+	position:relative;
+	top:20px;
+	font-family:Freestyle Script;
+	font-size:50px;
+	text-decoration:underline;
+	color:red;
+}
+h4{
+	font-size:22px;
+	color:white;
+}
+.owl-dots{
+	position:relative;
+	bottom:50px;
+}
+.owl-dot{
+	background:red;
+		color:black;
+}

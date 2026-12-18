@@ -1,0 +1,41 @@
+*{
+	margin:0;
+	box-sizing:border-box;
+}
+
+/*-----top header start-------*/
+.topheader{
+	
+	min-height:30px;
+	background:#000040;
+}
+
+.top p{
+	
+	padding-left:20px;
+}
+ .top ul li{
+	padding-left:20px;
+}
+/*-----top header end-------*/
+/*--------header section start---------*/
+.header{
+	min-height: 70px;
+}
+.header .navbar{
+        min-height: 70px;
+		
+}
+/*--------header section end-----------*/
+
+@media  (max-width:768px){
+    .header .nav-link{
+        text-align: center ;
+    }
+}
+/*-------footer start-------*/
+
+.footer{
+	background:#000040;
+}
+/*-----------footer end------------*/

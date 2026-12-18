@@ -1,0 +1,107 @@
+*{
+	margin:0px;
+	box-sizing:border-box;
+}
+.header{
+	min-height:70px;
+}
+.header .navbar{
+        min-height: 90px;
+		position:sticky;
+		z-index:1;
+}
+
+.carousel-item img{
+	height:500px;
+}
+.noti{
+    height:100px;  
+	color:#fff;
+	
+}
+.noti img{
+  height:60px;
+	border-radius:50%;
+	padding:5px;
+}
+.boy{
+	height:100px;
+}
+
+
+
+.card{
+	background:lavender;
+	
+}
+.card-body:hover{
+	background:#000080;
+	color:white;
+}
+/*-------------------card-s----------------*/
+.card-s{
+	background:white;
+	min-height:300px;
+}
+/*----------------card-s end----------------*/
+@media  (max-width:768px){
+    .header .nav-link{
+        text-align: center ;
+    }
+    #slider .carousel-caption {   
+       display: block !important;   
+       
+    } 
+    #slider .carousel-item img{
+        min-height:300px;
+	    }
+}
+/*-----------------form start------------------*/
+/*-------enquire section start------------------*/
+.bg{
+	background-image:url('..//images/ani.png');
+	background-repeat:no-repeat;
+	
+}
+/*-------enquire section end------------------*/
+	.form-control{
+		border-left:0px;
+		border-right:0px;
+		border-top:0px;
+		color:blue;
+		border-bottom:2px solid blue;
+	}
+	.btn{
+		padding:7px 40px;
+		font-size:19px;
+	}
+	a:hover{
+		color:black;
+		font-size:19px;
+		padding:7px 10px;
+	}
+	a{
+		text-decoration:none;
+		color:white;
+	}
+/*-----------------form end-------------------*/
+/*---------------news---------------*/
+	.btn-a{
+		min-height:50px;
+		min-width:470px;
+		position:relative;
+		top:40px;
+		background:white;
+		border-radius:29px;
+		box-shadow:1px 2px 5px 1px gray;
+		border:0px;
+	}
+	
+/*------------------------------*/
+/*-----footer start------------------*/
+
+.footer{
+	background:navy;
+}
+/*-----footer end------------------*/
+

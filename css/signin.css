@@ -1,0 +1,33 @@
+/*signin page style start*/
+
+.signin-image{
+    height:500px;
+}
+
+.signin-image img{
+    height:500px;
+    object-fit: cover;
+}
+.col-xl-5.signin-form {
+    padding-top: 50px;
+}
+.col-xl-5.signin-form .fa{
+    color:green;
+}
+
+.signin-form input {
+    background: transparent;
+    
+}
+.signin-form input::placeholder{
+    
+}
+
+.signin-form .form-control:focus {
+    color:#fff;
+    background-color:transparent;
+    border-color:#fff;
+   
+    box-shadow:none;
+}
+/*signin page style end*/

@@ -1,0 +1,40 @@
+*{
+	margin:0px;
+	box-sizing:border-box;
+}
+.item img{
+	height:400px;
+	object-fit:cover;
+	position:relative;
+	top:50px;
+}
+.owl-carousel owl-theme{
+	position:relative;
+	
+}
+h1{
+	font-family:Viner Hand ITC;
+	position:relative;
+	top:30px;
+	text-align:center;
+	font-size:40px;
+	color:#808000;
+}
+.owl-nav{
+	position:absolute;
+	top:200px;
+	color:white;
+	font-size:38px;
+}
+.owl-next{
+	position:relative;
+	left:1385px;
+}
+/*.owl-dots{
+	position:relative;
+	bottom:30px;
+}
+.owl-dot{
+	background:red;
+		color:black;
+}*/

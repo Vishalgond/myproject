@@ -1,0 +1,9 @@
+*{
+	margin:0px;
+	box-sizing:border-box;
+}
+.item{
+	height:300px;
+object-fit:cover;
+	
+}

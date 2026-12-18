@@ -1,0 +1,107 @@
+*{
+    font-family: poppins;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.header .navbar{
+        min-height: 90px;
+
+}
+
+#slider .carousel-caption{
+    background: rgba(0, 0, 0, .7);
+	min-height:100px;
+    width:100%;
+}
+
+#slider .carousel-caption {   
+    right: 0%;
+    left: 0%;
+   
+   
+}
+
+@media  (max-width:768px){
+    .header .nav-link{
+        text-align: center ;
+    }
+    #slider .carousel-caption {   
+       display: block !important;   
+       
+    } 
+    #slider .carousel-item img{
+        min-height:300px;
+	    }
+}
+
+
+.noti{
+    height:80px;  
+	color:#fff;
+}
+.service-btn:hover{
+    color:#fff !important;
+}
+.services .card{
+    margin-top: 10px;
+}
+
+
+.form-left{
+    min-height:500px;
+    background: #363cb6;
+
+}
+
+.form-right{
+    min-height: 500px;
+    background: linear-gradient(to right,#363cb6,#82cfed);
+}
+
+.inner-form {
+   min-height: 400px;
+	 border-top-left-radius:100px;
+    border-bottom-left-radius:100px;
+    
+}
+
+  .heading{
+	font-family:Arial;
+}
+.bg{
+	background:lavender;
+	font-weight:bold;
+}
+.bttn{
+	border-radius:25px;
+	border:0px;
+	position:relative;
+	left:28%;
+}
+.text{
+	position:relative;
+	top:180px;
+	font-family:Arial;
+}
+.btn2{
+	position:relative;
+	top:220px;
+	left:80px;
+	min-height:30px;
+	min-width:120px;
+	border-radius:20px;
+	border:0px;
+}
+/*---------*/
+.newsletter{
+	min-height:200px;
+}
+.news-content{
+	text-align:center !important;
+}
+.footer{
+	min-height:300px;
+}
+h5{
+	font-family:Arial;
+}

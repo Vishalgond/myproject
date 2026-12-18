@@ -1,0 +1,61 @@
+*{
+	margin:0px;
+	box-sizing:border-box;
+}
+/*-----top header start-------*/
+.topheader{
+	
+	min-height:30px;
+	background:#000040;
+}
+
+.top p{
+	
+	padding-left:20px;
+}
+ .top ul li{
+	padding-left:20px;
+}
+/*-----top header end-------*/
+.header{
+	min-height:70px;
+}
+.header .navbar{
+        min-height: 90px;
+		position:sticky;
+		z-index:1;
+}
+.span{
+	color:#000040;
+	font-family:Roboto;
+}
+/*---------------------------*/
+
+/*-----------form start------------*/
+.form-content{
+	padding-left:50px;
+}
+.content{
+	padding:20px;
+}
+.save{
+	background:#000040;
+	padding:6px 220px;
+	color:white;
+	font-size:19px;
+	border-radius:7px;
+}
+.save a{
+	text-decoration:none;
+	color:white;
+}
+/*-------------form end---------*/
+/*---------footer start------------*/
+.footer{
+	background:#000040;
+}
+/*----------footer end-----------*/
+@media  (max-width:768px){
+    .header .nav-link{
+        text-align: center ;
+    }

@@ -1,0 +1,28 @@
+*{
+	margin:0px;
+	box-sizing:border-box;
+}
+.item img{
+	height:460px;
+	object-fit:cover;
+	position:relative;
+	top:150px;
+}
+h1{
+	position:relative;
+	top:50px;
+	text-align:center;
+	font-family:Segoe Script;
+	color:#ff8000;
+	font-size:45px;
+}
+
+.owl-dots{
+	position:relative;
+	bottom:50px;
+	color:red;
+}
+.owl-dot{
+	background:red;
+		color:black;
+}
